@@ -1,5 +1,7 @@
 {
-  "date": "2026/12/03",
+  "date": "20261204",
   "source": "TWSE MI_MARGN",
-  "updated": "2026-12-03T08:49:34.349488"
+  "updated": "2026-12-04T13:31:10.482491",
+  "margin_balance": 8479722,
+  "short_balance": 211508
 }
