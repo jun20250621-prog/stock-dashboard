@@ -1,10 +1,10 @@
 {
   "date": "2026/12/15",
-  "updated": "2026-12-15T01:16:00.238862",
+  "updated": "2026-12-15T07:14:32.681917",
   "twii": {
-    "price": 37028.17,
-    "change": 213.78,
-    "change_pct": 0.58
+    "price": 36102.06,
+    "change": -712.34,
+    "change_pct": -1.93
   },
   "nasdaq": {
     "price": 23308.75,
@@ -23,33 +23,25 @@
   },
   "dji": {
     "price": 48499.55,
-    "change": -494.33,
+    "change": -494.35,
     "change_pct": -1.01
   },
   "tsmc": {
-    "price": 2050.0,
-    "change": 40.0,
-    "change_pct": 1.99
+    "price": 2000.0,
+    "change": -50.0,
+    "change_pct": -2.44
   },
   "mediatek": {
-    "price": 3450.0,
-    "change": -35.0,
-    "change_pct": -1.0
+    "price": 3355.0,
+    "change": -95.0,
+    "change_pct": -2.75
   },
   "foxconn": {
-    "price": 209.0,
-    "change": 3.0,
-    "change_pct": 1.46
+    "price": 206.0,
+    "change": -3.0,
+    "change_pct": -1.44
   },
   "history": [
-    {
-      "date": "2026/11/19",
-      "twii": 40194.91,
-      "nasdaq": 24429.88,
-      "sp500": 7323.63,
-      "dji": 50198.17,
-      "vix": 24.56
-    },
     {
       "date": "2026/11/19",
       "twii": 38426.89,
@@ -277,6 +269,14 @@
     {
       "date": "2026/12/15",
       "twii": 37028.17,
+      "nasdaq": 23308.75,
+      "sp500": 6984.58,
+      "dji": 48499.55,
+      "vix": 24.61
+    },
+    {
+      "date": "2026/12/15",
+      "twii": 36102.06,
       "nasdaq": 23308.75,
       "sp500": 6984.58,
       "dji": 48499.55,
